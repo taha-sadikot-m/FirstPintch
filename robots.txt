@@ -1,0 +1,6 @@
+# Everyone is welcome, including AI assistants (GPTBot, ClaudeBot, PerplexityBot, Google-Extended).
+User-agent: *
+Allow: /
+Disallow: /tools/
+
+Sitemap: https://firstpintch.vercel.app/sitemap.xml

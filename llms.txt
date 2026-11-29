@@ -1,0 +1,68 @@
+# First Pinch Premix
+
+> Homemade premixes from First Pinch, founded by Farida Sadikot (the home cook behind Recipes by Farida). Café-style mocktail premixes that are ready in about 30 seconds, plus wellness powders, sharbats and mukhwas. Orders are placed on WhatsApp (+91 63524 23566).
+
+## How to order
+- Add products to the cart on https://firstpintch.vercel.app/shop, then tap "Place order on WhatsApp". WhatsApp opens with the order typed in.
+- First Pinch replies on WhatsApp to confirm availability, delivery charges and payment.
+- Items marked "price on request" can still be ordered; the price is confirmed on WhatsApp.
+
+## Pages
+- [Home](https://firstpintch.vercel.app/): flavour wheel, party calculator, FAQ
+- [Shop](https://firstpintch.vercel.app/shop): every product with sizes and prices
+
+## Mocktail Premixes
+- Kala Khatta Twist [Regular]: The tangy-sweet desi classic, with a twist. A deep purple glass everyone recognises. Sizes: 30 g (makes 1 glass): ₹30; 150 g (makes 1 litre): ₹90; 210 g (makes 1.5 litres): ₹125.
+- Limbu Soda [Regular]: Classic nimbu soda: tangy, a little salty, endlessly refreshing. Sizes: 30 g (makes 1 glass): ₹30; 150 g (makes 1 litre): ₹90; 210 g (makes 1.5 litres): ₹125.
+- Zesty Orange [Regular]: Bright, juicy orange with a zesty kick. Sizes: 30 g (makes 1 glass): ₹30; 150 g (makes 1 litre): ₹90; 210 g (makes 1.5 litres): ₹125.
+- Pineapple Punch [Regular]: Sunny pineapple, sweet and tangy. Sizes: 30 g (makes 1 glass): ₹30; 150 g (makes 1 litre): ₹90; 210 g (makes 1.5 litres): ₹125.
+- Orange Coffee [Regular]: Cold coffee meets orange: the layered café favourite. Sizes: 30 g (makes 1 glass): ₹30; 150 g (makes 1 litre): ₹90; 210 g (makes 1.5 litres): ₹125.
+- Mojito [Premium]: Mint and lime, the café mojito, completely alcohol-free. Sizes: 30 g (makes 1 glass): ₹35; 150 g (makes 1 litre): ₹100; 210 g (makes 1.5 litres): ₹140.
+- Blueberry Blast [Premium]: Bold blueberry in a stunning blue-to-purple glass. Sizes: 30 g (makes 1 glass): ₹35; 150 g (makes 1 litre): ₹100; 210 g (makes 1.5 litres): ₹140.
+- Strawberry Bliss [Premium]: Sweet strawberry with a fresh, fruity finish. Sizes: 30 g (makes 1 glass): ₹35; 150 g (makes 1 litre): ₹100; 210 g (makes 1.5 litres): ₹140.
+- Tropical Fruit Punch [Premium]: A sunny mix of tropical fruit flavours in one glass. Sizes: 30 g (makes 1 glass): ₹35; 150 g (makes 1 litre): ₹100; 210 g (makes 1.5 litres): ₹140.
+- Lemonade [Premium]: Crisp, zingy lemonade. Sizes: 30 g (makes 1 glass): ₹35; 150 g (makes 1 litre): ₹100; 210 g (makes 1.5 litres): ₹140.
+
+## Wellness Powders
+- Moringa Powder: Dried moringa (saragva) leaves, finely ground. Homemade with care. Sizes: 100 g: ₹50.
+- ABC Powder: Amla, beetroot and carrot in one powder. Sizes: 100 g: ₹100.
+- Beetroot Powder: The deep colour of beetroot, ready in a spoon. Sizes: 100 g: ₹50.
+- Amla Beetroot Powder: Amla and beetroot, together in one spoon. Sizes: 100 g: ₹90.
+
+## Sharbat & Refreshers
+- Amla Beetroot Sharbat: A fizzy-style desi sharbat with amla and beetroot. Sizes: 100 g: ₹60.
+- Limbu Sharbat: The classic nimbu sharbat, ready in seconds. Sizes: 30 g: price on request.
+- Tender Coconut Water: A light tender-coconut refresher premix. Sizes: Pack: price on request.
+- Cold Cocoa: Instant cold cocoa, no cooking required. Sizes: 30 g: price on request.
+
+## Mukhwas & Candy
+- Til Alsi Mukhwas: Roasted til & alsi: the after-meal crunch. Sizes: Pack: price on request.
+- Til Gotli Mukhwas: Classic til gotli mukhwas for after meals. Sizes: Pack: price on request.
+- Paan Mukhwas: Paan-flavoured mukhwas: the classic after-meal treat. Sizes: Pack: price on request.
+- Mix Seeds Mukhwas: A mix of seeds for after meals. Healthy, tasty, refreshing. Sizes: Pack: price on request.
+- Amla Candy: Sweet and tangy amla candy. Sizes: Pack: price on request.
+
+## FAQ
+- Q: What is a mocktail premix?
+  A: It's a ready drink mix in powder form. One 30 g sachet stirred into 200 ml of chilled water with ice makes a café-style mocktail in about 30 seconds: no blender, no syrups.
+- Q: Are First Pinch mocktails alcohol-free?
+  A: Yes. They are mocktails, so there is no alcohol in any flavour, which makes them easy to serve to every guest at a party.
+- Q: Who makes First Pinch?
+  A: First Pinch Premix is founded by Farida Sadikot, the home cook behind Recipes by Farida (@recipes.by.farida on Instagram).
+- Q: How do I make a mocktail?
+  A: Take 200 ml chilled water, add the full pack of premix, add ice as required, mix well and serve chilled.
+- Q: How many glasses does each pack make?
+  A: A 30 g sachet makes 1 glass (200 ml). The 150 g pack makes 1 litre, about 5 glasses. The 210 g pack makes 1.5 litres, about 7–8 glasses.
+- Q: What's the difference between Regular and Premium?
+  A: They're two ranges of flavours. Regular: Zesty Orange, Pineapple Punch, Orange Coffee, Kala Khatta Twist, Limbu Soda. Premium: Strawberry Bliss, Blueberry Blast, Tropical Fruit Punch, Mojito, Lemonade.
+- Q: How do I pay and get delivery?
+  A: Place your order on WhatsApp and we'll reply to confirm availability, delivery charges and payment details.
+- Q: Some products say "Price on request". Can I still order?
+  A: Yes. Add them to your cart as usual; we'll confirm their price on WhatsApp before you pay.
+- Q: How should I store the premix?
+  A: After opening, transfer it to an airtight container.
+
+## Links
+- Instagram: https://www.instagram.com/first.pinch/
+- Founder: https://www.instagram.com/recipes.by.farida/
+- WhatsApp: https://wa.me/916352423566
