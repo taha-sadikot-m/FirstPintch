@@ -69,7 +69,7 @@ window.FP_CATEGORIES = [
 
     // ---- Sharbat & refreshers ----
     { id: 'amla-beetroot-sharbat', name: 'Amla Beetroot Sharbat', category: 'refreshers', color: '#B3203F',
-      desc: 'A fizzy-style desi sharbat with amla and beetroot.',
+      desc: 'A refreshing desi sharbat with amla and beetroot.', how: ['Take 200 ml water', 'Add 2 tbsp of premix', 'Add ice cubes as required', 'Mix well & serve chilled'],
       image: 'assets/products/amla-beetroot-sharbat.webp', variants: [{ id: '100g', label: '100 g', price: 60 }] },
     { id: 'limbu-sharbat', name: 'Limbu Sharbat', category: 'refreshers', color: '#E0A21A',
       desc: 'The classic nimbu sharbat, ready in seconds.', how: ['Take 200 ml chilled water', 'Add the full pack', 'Add ice as required', 'Mix well & serve chilled'],
